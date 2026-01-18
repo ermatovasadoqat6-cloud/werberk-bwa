@@ -1,0 +1,156 @@
+@media only screen and (min-width:375px) {
+    .bular {
+        display: none;
+    }
+
+    .yamal {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .lamin {
+        font-size: 24px;
+        color: #83888F;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        width: 200px;
+    }
+
+    .neymar {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .messi {
+        background-color: #F4F1EB;
+        color: #333D4B;
+        padding: 25px;
+        border-radius: 10px;
+
+        &:hover {
+            background-color: #0E8784;
+            color: white;
+        }
+    }
+
+    .olanso {
+        font-size: 27px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        margin-top: 0;
+        margin-bottom: 0;
+    }
+
+    .cucurella {
+        font-size: 17px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        margin-top: 10px;
+        margin-bottom: 0;
+    }
+
+    .cr7 {
+        display: none;
+    }
+
+    .crutoes {
+        background-color: #333D4B;
+        padding: 32px 25px;
+        margin-top: 40px;
+        border-radius: 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .casilas {
+        color: #FFFFFF;
+        font-size: 24px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        margin-top: 0;
+        margin-bottom: 0;
+    }
+
+    .buffon {
+        color: #FFFFFF;
+        font-family: Arial, Helvetica, sans-serif;
+        width: 250px;
+    }
+
+    .span {
+        color: #0E8784;
+    }
+
+    .muhammadali {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+
+@media only screen and (min-width:768px) {
+    .com {
+        display: none;
+    }
+
+    .crutoes {
+        padding: 27px 44px;
+    }
+
+    .buffon {
+        width: 550px;
+    }
+
+    .bular {
+        display: flex;
+    }
+
+    .messi {
+        width: 235px;
+        padding-bottom: 84px;
+    }
+
+    .neymar {
+        display: flex;
+        flex-direction: row;
+    }
+
+    .lamin {
+        width: 500px;
+    }
+
+    .cr7 {
+        display: none;
+    }
+}
+
+@media only screen and (min-width:1440px) {
+    .logo {
+        width: 236px;
+        height: 26px;
+    }
+
+    .cr7 {
+        display: flex;
+    }
+
+    .prisident {
+        display: flex;
+        align-items: flex-start;
+        margin-top: 50px;
+        gap: 125px;
+    }
+
+    .beckham {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .crutoes {
+        padding: 27px 90px;
+    }
+
+    .muhammadali {
+        align-items: end;
+    }
+}

@@ -1,0 +1,170 @@
+.ota-div {
+    background-color: #333D4B;
+    border-radius: 15px;
+    padding-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 850px;
+}
+
+.ota-div2 {
+    background-color: #333D4B;
+    border-radius: 15px;
+    padding-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 450px;
+    margin-top: 150px;
+}
+
+.title2 {
+    color: #FEFCF7;
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 0;
+}
+
+.why {
+    color: #FEFCF7;
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 0;
+}
+
+.start-text2 {
+    color: #FEFCF7;
+    font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 400;
+    width: 300px;
+    text-align: center;
+}
+
+.bola-div {
+    background-color: #0E8784;
+    border-radius: 10px;
+    padding-top: 72px;
+    padding-bottom: 50px;
+    padding-left: 20px;
+    padding-right: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.discover {
+    color: #FEFCF7;
+    text-align: center;
+    width: 220px;
+}
+
+.hero-sc {
+    height: 1400px;
+}
+
+.alt {
+    border-radius: 10px;
+    margin-top: -110px;
+}
+
+.aboutcha {
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 300px;
+}
+
+@media only screen and (min-width:768px) {
+    .title2 {
+        font-size: 40px;
+        margin-top: 0;
+        text-align: start;
+    }
+
+    .start-text2 {
+        width: 540px;
+    }
+
+    .discover {
+        text-align: start;
+        width: 400px;
+    }
+
+    .bola-div {
+        display: flex;
+        flex-direction: row;
+        padding: 40px 50px 40px 70px;
+        gap: 50px;
+    }
+
+    .ota-div {
+        height: 508px;
+    }
+
+    .hero-sc {
+        height: 970px;
+    }
+}
+
+@media only screen and (min-width:1440px) {
+    .title2 {
+        font-size: 30px;
+        margin-top: 0;
+        text-align: center;
+    }
+
+    .start-text2 {
+        width: 540px;
+    }
+
+    .discover {
+        text-align: center;
+        width: 255px;
+        margin-left: 100px;
+    }
+
+    .bola-div {
+        flex-direction: column;
+        width: 350px;
+    }
+
+    .why {
+        color: #FEFCF7;
+        font-size: 40px;
+        text-align: center;
+        margin-bottom: 0;
+    }
+
+    .amaki-div {
+        display: flex;
+        gap: 30px;
+        margin-top: 20px;
+    }
+
+    .ota-div {
+        height: 450px;
+    }
+
+    .hero-sc {
+        height: 730px;
+    }
+
+    .alt {
+        width: 500px;
+    }
+
+    .title2 {
+        text-align: start;
+        width: 400px;
+        margin-left: 0;
+        font-size: 35px;
+    }
+
+    .start-text2 {
+        text-align: start;
+    }
+}

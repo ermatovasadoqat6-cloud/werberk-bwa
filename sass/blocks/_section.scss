@@ -1,0 +1,227 @@
+.sonlar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.raqamlar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 70px;
+}
+
+.rqamlar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 70px;
+    background-color: #333D4B;
+    padding: 50px 0px;
+    border-radius: 10px;
+}
+
+.pick {
+    color: white;
+    text-align: center;
+    font-size: 30px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.from {
+    color: white;
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    width: 300px;
+}
+
+.ronaldo {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.rnaldo {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.surany {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+    margin-top: 50px;
+}
+
+.car {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    align-items: center;
+}
+
+.svg {
+    display: none;
+}
+
+.so {
+    color: #333D4B;
+    font-size: 35px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.image19 {
+    display: none;
+}
+
+.karnay {
+    margin-top: 70px;
+}
+
+@media only screen and (min-width:768px) {
+    .raqamlar {
+        align-items: start;
+    }
+
+    .image19 {
+        display: flex;
+    }
+
+    .rqamlar {
+        align-items: start;
+        padding: 50px 40px;
+    }
+
+    .sonlar {
+        align-items: start;
+    }
+
+    .ronaldo {
+        display: flex;
+        flex-direction: row;
+        gap: 10px;
+    }
+
+    .rnaldo {
+        display: flex;
+        flex-direction: row;
+        gap: 10px;
+    }
+
+    .alt {
+        width: 573px;
+    }
+
+    .ota-div2 {
+        height: 500px;
+    }
+
+    .title2 {
+        width: 450px;
+        font-size: 40px;
+        margin-bottom: 7px;
+        text-align: center;
+    }
+
+    .start-text2 {
+        text-align: center;
+    }
+
+    .karnay {
+        margin-top: 70px;
+    }
+
+    .surany {
+        display: flex;
+        flex-direction: row;
+        gap: 50px;
+        justify-content: center;
+    }
+
+    .cofeeroaster {
+        margin-left: 70px;
+        margin-bottom: 7px;
+    }
+
+    .soz {
+        width: 160px;
+    }
+
+    .matn {
+        width: 230px;
+    }
+
+    .pick {
+        width: 160px;
+        text-align: start;
+    }
+
+    .from {
+        width: 220px;
+        text-align: start;
+    }
+
+    .svg {
+        width: 500px;
+        display: flex;
+    }
+}
+
+@media only screen and (min-width:1440px) {
+    .soz {
+        text-align: start;
+        width: 320px;
+    }
+
+    .image19 {
+        width: 750px;
+    }
+
+    .matn {
+        text-align: start;
+        width: 300px;
+    }
+
+    .pick {
+        text-align: start;
+        width: 320px;
+    }
+
+    .from {
+        text-align: start;
+        width: 300px;
+    }
+
+    .ronaldo {
+        display: flex;
+        gap: 95px;
+    }
+
+    .rnaldo {
+        display: flex;
+        flex-direction: row;
+        gap: 50px;
+    }
+
+    .karnay {
+        margin-left: 480px;
+        margin-top: 50px;
+    }
+
+    .car {
+        width: 285px;
+    }
+
+    .surany {
+        display: flex;
+        flex-direction: row;
+        gap: 100px;
+        justify-content: center;
+    }
+}
